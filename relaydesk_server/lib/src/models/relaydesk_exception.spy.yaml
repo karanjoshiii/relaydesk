@@ -1,0 +1,4 @@
+exception: RelaydeskException
+fields:
+  message: String
+  code: String

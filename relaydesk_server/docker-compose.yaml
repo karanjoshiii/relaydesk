@@ -1,0 +1,44 @@
+services:
+  # Development services
+  postgres:
+    image: ghcr.io/serverpod/postgres:16
+    ports:
+      - "8090:5432"
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_DB: relaydesk
+      POSTGRES_PASSWORD: "uevC1yZ--9quXsabGOLf7flSppOFpiow"
+    volumes:
+      - relaydesk_data:/var/lib/postgresql/data
+
+  redis:
+    image: redis:6.2.6
+    ports:
+      - "8091:6379"
+    command: redis-server --requirepass "NSPglDWAjoomZ6i4vUXShkVTpOuqedTi"
+    environment:
+      - REDIS_REPLICATION_MODE=master
+
+  # Test services
+  postgres_test:
+    image: ghcr.io/serverpod/postgres:16
+    ports:
+      - "9090:5432"
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_DB: relaydesk_test
+      POSTGRES_PASSWORD: "ior4-_a2383p23LrMHBshQPsn8aFVSmF"
+    volumes:
+      - relaydesk_test_data:/var/lib/postgresql/data
+
+  redis_test:
+    image: redis:6.2.6
+    ports:
+      - "9091:6379"
+    command: redis-server --requirepass "whM6ZDuISMRmjx1MtBUPQs0Bryk7IsxB"
+    environment:
+      - REDIS_REPLICATION_MODE=master
+
+volumes:
+  relaydesk_data:
+  relaydesk_test_data:

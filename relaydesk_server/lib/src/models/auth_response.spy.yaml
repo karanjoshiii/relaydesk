@@ -1,0 +1,5 @@
+class: AuthResponse
+fields:
+  user: UserProfile
+  token: String
+  expiresAt: DateTime

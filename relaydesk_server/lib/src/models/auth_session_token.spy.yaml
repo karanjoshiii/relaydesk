@@ -1,0 +1,13 @@
+class: AuthSessionToken
+table: auth_session_token
+fields:
+  userId: int, relation(parent=app_user, onDelete=Cascade)
+  token: String
+  expiresAt: DateTime
+  createdAt: DateTime
+indexes:
+  auth_session_token_idx:
+    fields: token
+    unique: true
+  auth_session_user_idx:
+    fields: userId

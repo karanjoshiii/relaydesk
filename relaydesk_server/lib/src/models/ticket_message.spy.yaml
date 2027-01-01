@@ -1,0 +1,13 @@
+class: TicketMessage
+table: ticket_message
+fields:
+  ticketId: int, relation(parent=support_ticket, onDelete=Cascade)
+  authorId: int
+  authorName: String
+  authorRole: String
+  body: String
+  isInternal: bool
+  createdAt: DateTime
+indexes:
+  ticket_message_ticket_idx:
+    fields: ticketId

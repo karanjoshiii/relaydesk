@@ -1,0 +1,5 @@
+class: QueueOverview
+fields:
+  queue: SupportQueue
+  openTicketCount: int
+  breachedSlaCount: int

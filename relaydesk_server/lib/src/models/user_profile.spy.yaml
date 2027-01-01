@@ -1,0 +1,7 @@
+class: UserProfile
+fields:
+  id: int
+  fullName: String
+  email: String
+  role: String
+  createdAt: DateTime

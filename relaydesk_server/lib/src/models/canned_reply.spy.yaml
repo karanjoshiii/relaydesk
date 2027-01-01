@@ -1,0 +1,9 @@
+class: CannedReply
+table: canned_reply
+fields:
+  title: String
+  category: String
+  body: String
+  authorName: String
+  usageCount: int
+  updatedAt: DateTime

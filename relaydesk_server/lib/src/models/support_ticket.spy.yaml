@@ -1,0 +1,29 @@
+class: SupportTicket
+table: support_ticket
+fields:
+  code: String
+  subject: String
+  description: String
+  priority: TicketPriority
+  status: TicketStatus
+  queueId: int, relation(parent=support_queue, onDelete=Cascade)
+  customerId: int, relation(parent=app_user, onDelete=Cascade)
+  customerName: String
+  assignedAgentId: int?
+  assignedAgentName: String?
+  tags: String
+  firstResponseAt: DateTime?
+  slaDueAt: DateTime
+  resolvedAt: DateTime?
+  createdAt: DateTime
+  updatedAt: DateTime
+indexes:
+  support_ticket_code_idx:
+    fields: code
+    unique: true
+  support_ticket_queue_idx:
+    fields: queueId
+  support_ticket_customer_idx:
+    fields: customerId
+  support_ticket_status_idx:
+    fields: status

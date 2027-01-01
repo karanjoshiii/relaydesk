@@ -1,0 +1,24 @@
+auth:
+  - signUp:
+  - signIn:
+  - me:
+  - signOut:
+  - listAgents:
+desk:
+  - getSummary:
+  - seedDemoData:
+  - streamUpdates:
+queue:
+  - listQueues:
+  - createQueue:
+  - listCannedReplies:
+  - createCannedReply:
+ticket:
+  - listTickets:
+  - getTicketDetail:
+  - createTicket:
+  - addReply:
+  - assignAgent:
+  - updateStatus:
+greeting:
+  - hello:

@@ -1,0 +1,14 @@
+name: _
+publish_to: none
+
+environment:
+  sdk: '^3.12.2'
+
+workspace:
+  - relaydesk_client
+  - relaydesk_server
+  - relaydesk_flutter
+
+dependency_overrides:
+  postgres: 3.5.16
+

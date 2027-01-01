@@ -1,0 +1,8 @@
+enum: TicketStatus
+serialized: byName
+values:
+  - open
+  - inProgress
+  - waitingOnCustomer
+  - resolved
+  - closed

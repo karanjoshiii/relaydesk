@@ -1,0 +1,7 @@
+class: DeskStreamUpdate
+fields:
+  kind: String
+  ticketId: int?
+  queueId: int?
+  message: String
+  timestamp: DateTime

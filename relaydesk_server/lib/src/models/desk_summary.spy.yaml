@@ -1,0 +1,11 @@
+class: DeskSummary
+fields:
+  totalTickets: int
+  openTickets: int
+  urgentTickets: int
+  slaBreachedTickets: int
+  resolvedTickets: int
+  avgResolutionMinutes: int
+  recentMessages: List<TicketMessage>
+  cachedAt: DateTime
+  fromCache: bool

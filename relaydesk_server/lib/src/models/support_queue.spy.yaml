@@ -1,0 +1,13 @@
+class: SupportQueue
+table: support_queue
+fields:
+  name: String
+  slug: String
+  description: String
+  slaFirstResponseMinutes: int
+  slaResolutionMinutes: int
+  createdAt: DateTime
+indexes:
+  support_queue_slug_idx:
+    fields: slug
+    unique: true
